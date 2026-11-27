@@ -1,0 +1,76 @@
+PASS layout 320px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 375px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 390px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 768px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 1024px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 1440px, 16 pages: no horizontal overflow, exactly one h1
+PASS every page has title, description, canonical, JSON-LD
+PASS titles <= 70 chars, descriptions <= 165
+PASS internal links resolve (25 unique)
+PASS section-cut tab switches highlight + panel
+PASS tab arrow-key navigation
+PASS finder: empty submit shows error
+PASS finder: answers give recommendation + prefilled link
+PASS PLZ 82140 -> in area
+PASS PLZ 10115 -> outside list message
+PASS PLZ invalid -> error + aria-invalid
+PASS calc: empty area rejected
+PASS calc: Rohbau 140 m2 -> 95.000 bis 155.000 (700-1100 x 140 = 98k-154k, rounded outward to 5
+PASS calc: hard-ground surcharge (+5% low / +20% high) -> 100.000 bis 185.000 (rounded)
+PASS calc: out-of-range area rejected
+PASS form: prefill from query (Anbau radio + textarea)
+PASS form: only step 1 is rendered initially (steps 2+3 display:none)
+PASS form step1 -> step2
+PASS form step2: empty PLZ blocked
+PASS form step3: empty submit blocked, errors shown
+PASS form: invalid e-mail blocked
+PASS form: valid -> success message shown (no endpoint configured: nothing is sent, see README 
+PASS mobile menu opens (aria-expanded, panel visible)
+PASS mobile menu closes with Escape
+PASS tap targets >= 40px on home (375)
+PASS project filter shows 1 of 6 (Anbau)
+PASS reduced-motion: hero headline fully visible (no mask offset), statement fully inked, marqu
+PASS per page: JSON-LD valid + matches visible FAQ, heading order, img alt/dims/loaded, canonic
+PASS robots.txt disallows all while staging; sitemap lists 12 urls, none of the noindex pages
+PASS keyboard: 14 tab stops on home all show a >=2px focus outline
+PASS form: failed send shows error message and re-enables button
+PASS lab perf (CDP, 375px, 4x CPU, slow-4G, cold cache): {"home":{"LCP_ms":1472,"CLS":0,"INP_ms
+PASS no console/runtime errors in run (excluding the deliberate failed-send 404)
+PASS layout 320px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 375px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 390px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 768px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 1024px, 16 pages: no horizontal overflow, exactly one h1
+PASS layout 1440px, 16 pages: no horizontal overflow, exactly one h1
+PASS every page has title, description, canonical, JSON-LD :: []
+PASS titles <= 70 chars, descriptions <= 165 :: []
+PASS internal links resolve (25 unique)
+PASS section-cut tab switches highlight + panel
+PASS tab arrow-key navigation
+PASS finder: empty submit shows error
+PASS finder: answers give recommendation + prefilled link
+PASS PLZ 82140 -> in area
+PASS PLZ 10115 -> outside list message
+PASS PLZ invalid -> error + aria-invalid
+PASS calc: empty area rejected
+PASS calc: Rohbau 140 m2 -> 95.000 bis 155.000 (700-1100 x 140 = 98k-154k, rounded outward to 5k) :: Rohbau Neubau (Massivbauweise), 140 m²ca. 95.000 bis 155.000 €Orientierungsspanne zur ersten Einschätzung, keine Preisli
+PASS calc: hard-ground surcharge (+5% low / +20% high) -> 100.000 bis 185.000 (rounded) :: Rohbau Neubau (Massivbauweise), 140 m²ca. 100.000 bis 185.000 €Orientierungsspanne zur ersten Einsch
+PASS calc: out-of-range area rejected
+PASS form: prefill from query (Anbau radio + textarea)
+PASS form: only step 1 is rendered initially (steps 2+3 display:none)
+PASS form step1 -> step2
+PASS form step2: empty PLZ blocked
+PASS form step3: empty submit blocked, errors shown
+PASS form: invalid e-mail blocked
+PASS form: valid -> success message shown (no endpoint configured: nothing is sent, see README blocker)
+PASS mobile menu opens (aria-expanded, panel visible) :: {"ex":"true","vis":"visible","cls":"nav open","disp":"block","w":375}
+PASS mobile menu closes with Escape
+PASS tap targets >= 40px on home (375)
+PASS project filter shows 1 of 6 (Anbau)
+PASS reduced-motion: hero headline fully visible (no mask offset), statement fully inked, marquee static, no hidden reveals
+PASS per page: JSON-LD valid + matches visible FAQ, heading order, img alt/dims/loaded, canonical, noindex (staging), no forbidden words
+PASS robots.txt disallows all while staging; sitemap lists 12 urls, none of the noindex pages :: User-agent: * Disallow: / 
+PASS keyboard: 14 tab stops on home all show a >=2px focus outline
+PASS form: failed send shows error message and re-enables button
+PASS lab perf (CDP, 375px, 4x CPU, slow-4G, cold cache): {"home":{"LCP_ms":1472,"CLS":0,"INP_ms":32,"KB_total":365,"KB_js":135,"KB_img":114,"requests":15},"service":{"LCP_ms":1504,"CLS":0,"INP_ms":24,"KB_total":279,"KB_js":135,"KB_img":27,"requests":11}}
+PASS no console/runtime errors in run (excluding the deliberate failed-send 404)

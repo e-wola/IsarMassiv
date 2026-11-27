@@ -1,0 +1,1 @@
+{"name":"isarmassiv-bau-site","private":true,"type":"module","scripts":{"build":"node build.mjs"}}
